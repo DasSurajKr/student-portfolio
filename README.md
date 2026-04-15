@@ -1,7 +1,7 @@
 
 # AWS Fullstack Developer Portfolio
 
-Welcome to my portfolio! I'm an AWS Fullstack Developer passionate about building scalable, cloud-native applications.
+I'm an AWS Fullstack Developer passionate about building scalable, cloud-native applications.
 
 ## About Me
 
