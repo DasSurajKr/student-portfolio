@@ -1,0 +1,23 @@
+Frontend Skills
+
+HTML, CSS, JavaScript
+React / Angular 
+Responsive design (Bootstrap, Tailwind)
+
+Backend Skills
+
+Node.js / Python / Java
+REST APIs 
+Authentication (JWT, OAuth)
+
+AWS Cloud Skills
+
+EC2 (compute services)
+S3 (storage)
+IAM
+
+DevOps & Tools
+
+Git & GitHub
+CI/CD (CodePipeline, Jenkins)
+Docker (basic knowledge)
