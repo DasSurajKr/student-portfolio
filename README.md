@@ -7,8 +7,6 @@ Welcome to my portfolio! I'm an AWS Fullstack Developer passionate about buildin
 
 I'm a fullstack developer training in Amazon Web Services (AWS) with expertise in designing and deploying end-to-end solutions. I combine frontend and backend development skills with cloud architecture knowledge to create robust applications.
 
-## Skills
-
 ### Frontend
 - React 
 - TypeScript / JavaScript
