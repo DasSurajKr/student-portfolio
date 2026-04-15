@@ -1,9 +1,0 @@
-About AWS Full Stack Developer
-
-An AWS Full Stack Developer is a software professional who builds and manages both the frontend (user interface) and backend (server, database, APIs) of web applications using Amazon Web Services (AWS). They are responsible for creating scalable, secure, and high-performing applications by combining development skills with cloud services.
-
-They work with technologies like JavaScript frameworks for the frontend and backend languages such as Node.js or Python, while using AWS tools like EC2, S3, Lambda, and DynamoDB to deploy and manage applications in the cloud.
-
-These developers ensure smooth user experiences, handle server logic, manage databases, and implement cloud infrastructure. They also focus on automation, security, and continuous integration/deployment.
-
-In short, an AWS Full Stack Developer bridges the gap between frontend design, backend development, and cloud infrastructure.
